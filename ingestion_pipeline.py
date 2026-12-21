@@ -14,7 +14,7 @@ def load_documents(docs_path="docs"):
     # Check if docs directory exists
     if not os.path.exists(docs_path):
         raise FileNotFoundError(f"The directory {docs_path} does not exist. Please create it and add your company files.")
-    # update
+    
 
     loader = DirectoryLoader(
         path=docs_path,

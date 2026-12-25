@@ -21,7 +21,7 @@ def load_documents(docs_path="docs"):
         glob="*.txt",
         loader_cls=TextLoader
     )
-    
+    # update
     documents = loader.load()
     
     if len(documents) == 0:
